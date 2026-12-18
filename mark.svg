@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+ <defs>
+  <linearGradient id="rim" x2="0" y2="1">
+   <stop stop-color="#fff092"/><stop offset=".35" stop-color="#ffcd1c"/><stop offset="1" stop-color="#ff9200"/>
+  </linearGradient>
+  <linearGradient id="honey" x2="0" y2="1">
+   <stop stop-color="#ba4700"/><stop offset=".53" stop-color="#ff9200"/><stop offset="1" stop-color="#ffda38"/>
+  </linearGradient>
+  <g id="cell">
+   <path d="M-4-23Q0-25 4-23L19-14Q22-12 22-8V8Q22 12 19 14L4 23Q0 25-4 23L-19 14Q-22 12-22 8V-8Q-22-12-19-14Z" fill="url(#rim)" stroke="#45200e" stroke-width="4"/>
+   <path d="M-2-15Q0-16 2-15L13-9Q14-8 14-6V6Q14 8 12 9L2 15Q0 16-2 15L-12 9Q-14 8-14 6V-6Q-14-8-12-9Z" fill="url(#honey)" stroke="#b25600" stroke-width="2"/>
+   <path d="M-12 0Q-7-4 0 0T12-1V6L0 13-12 6Z" fill="#ffdd38"/>
+   <path d="M-10 2Q-7 0-3 1" stroke="#fff9bd" stroke-width="3" stroke-linecap="round"/>
+  </g>
+ </defs>
+ <use href="#cell" x="50" y="26"/>
+ <use href="#cell" x="28" y="64"/>
+ <use href="#cell" x="72" y="64"/>
+ <path d="M13 76Q17 79 17 86C17 92 24 92 24 87L24 83M66 85Q69 87 69 93C69 100 77 100 77 93Q77 84 81 82" fill="#ffae00" stroke="#45200e" stroke-width="3.5" stroke-linejoin="round"/>
+</svg>
